@@ -74,11 +74,11 @@ python app.py
 
 kline.png:
 
-![kline](template/kline.png)
+![kline](/AceSuperBest/smm2-candlestick/raw/master/template/kline.png)
 
 kline-merged.png
 
-![merged](template/kline-merged.png)
+![merged](/AceSuperBest/smm2-candlestick/raw/master/template/kline-merged.png)
 
 
 # 图像属性
